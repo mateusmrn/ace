@@ -1,6 +1,6 @@
 [project]
 name = "ace"
-version = "0.1.2"
+version = "0.2.0"
 description = "Anki add-on for practicing code: write a solution during review, then diff its output against the reference"
 readme = "README.md"
 authors = [

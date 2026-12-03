@@ -6,7 +6,10 @@ from typing import Literal, TypedDict
 
 from .logger import logger
 
-RUN_TIMEOUT_SECONDS = 5
+# Applies to each run separately, not to the pair. Sized for executor scripts that
+# start a container rather than just an interpreter: container startup alone is a
+# fifth of a second before the database inside it begins accepting connections.
+RUN_TIMEOUT_SECONDS = 10
 
 
 class SuccessResult(TypedDict):
